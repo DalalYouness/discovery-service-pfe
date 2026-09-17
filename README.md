@@ -1,5 +1,7 @@
 # Discovery Service PFE
 
+This service is part of my final year master's degree project.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=java" alt="Java 21" />
   <img src="https://img.shields.io/badge/Spring%20Boot-4.0.6-brightgreen?style=for-the-badge&logo=springboot" alt="Spring Boot 4.0.6" />
@@ -13,9 +15,9 @@ This project acts as the central registry in a microservices ecosystem, allowing
 
 ## Overview
 
-In distributed systems, services often need to find and communicate with each other without hardcoded addresses. This project solves that problem by using Netflix Eureka, a service registry and discovery mechanism.
+In distributed systems, services often need to find and communicate with each other without hardcoded addresses. This project solves that problem by using Netflix Eureka, a service registry and discovery tool that enables dynamic service lookup.
 
-The application runs as a Eureka Server and keeps track of all microservices that register with it. It provides a dashboard for monitoring service health and status, which is essential for production-ready distributed applications.
+The application runs as a Eureka Server and keeps track of all microservices that register with it. It provides a dashboard for monitoring service health and status, which is essential for production-grade distributed systems.
 
 ## Why this project matters
 
@@ -135,22 +137,6 @@ This project reflects a strong understanding of backend engineering and system d
 - Distributed systems
 - Cloud-native application architecture
 - Enterprise application integration
-
-## Future improvements
-
-- Add authentication and security for the Eureka dashboard
-- Configure Docker support for easier deployment
-- Add health checks and monitoring
-- Expand the ecosystem with additional microservices
-- Integrate with API Gateway and configuration server patterns
-
-## License
-
-This project is currently provided as a development repository and is open for extension and learning purposes.
-
-## Contact
-
-For collaboration or project discussions, feel free to connect through the repository owner profile on GitHub.
 
 ---
 
